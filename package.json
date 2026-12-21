@@ -1,0 +1,47 @@
+{
+  "name": "pindou-pattern-maker",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "本地拼豆图纸生成器：MARD 221 参考色卡、OKLab 最近实色、主机 SQLite 持久化",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "npm run build:server && npm run build:web",
+    "build:server": "tsc -p tsconfig.server.json --noEmit && esbuild server/index.ts --bundle --platform=node --format=esm --target=node22 --packages=external --outfile=dist/server/index.js",
+    "build:web": "tsc -p tsconfig.web.json --noEmit && vite build",
+    "start": "node dist/server/index.js",
+    "test": "vitest run",
+    "test:e2e": "npm run build && playwright test",
+    "typecheck": "tsc -p tsconfig.server.json --noEmit && tsc -p tsconfig.web.json --noEmit && tsc -p tsconfig.tests.json --noEmit",
+    "test:export": "vitest run -c tests/export-a/vitest.config.ts",
+    "package:offline": "node scripts/package-offline.mjs"
+  },
+  "dependencies": {
+    "@fastify/multipart": "^10.1.10",
+    "@fastify/static": "11.0.0",
+    "@fontsource/noto-sans-sc": "5.3.2",
+    "@napi-rs/canvas": "1.2.1",
+    "fastify": "5.12.10",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.6",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/pngjs": "6.0.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "6.3.1",
+    "esbuild": "0.28.2",
+    "pngjs": "7.0.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
+  }
+}

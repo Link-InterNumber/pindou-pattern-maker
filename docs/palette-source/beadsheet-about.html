@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于本站与色号数据来源 | BeadSheet</title>
+<meta name="description" content="BeadSheet 如何给拼豆配色，以及 MARD、Perler、Hama、Artkal 色号数据从哪里来。">
+<link rel="canonical" href="https://beadsheet.com/zh/about/">
+<link rel="alternate" hreflang="en" href="https://beadsheet.com/about/">
+<link rel="alternate" hreflang="zh-Hans" href="https://beadsheet.com/zh/about/">
+<link rel="alternate" hreflang="x-default" href="https://beadsheet.com/about/">
+<meta name="robots" content="index,follow">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BeadSheet">
+<meta property="og:title" content="关于本站与色号数据来源 | BeadSheet">
+<meta property="og:description" content="BeadSheet 如何给拼豆配色，以及 MARD、Perler、Hama、Artkal 色号数据从哪里来。">
+<meta property="og:url" content="https://beadsheet.com/zh/about/">
+<meta property="og:image" content="https://beadsheet.com/assets/samples/og-image-zh.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="关于本站与色号数据来源 | BeadSheet">
+<meta name="twitter:description" content="BeadSheet 如何给拼豆配色，以及 MARD、Perler、Hama、Artkal 色号数据从哪里来。">
+<meta name="twitter:image" content="https://beadsheet.com/assets/samples/og-image-zh.png">
+<meta name="theme-color" content="#d6336c">
+<meta name="application-name" content="BeadSheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.c8f60d4fe5.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"关于与致谢","description":"BeadSheet 如何给拼豆配色，以及 MARD、Perler、Hama、Artkal 色号数据从哪里来。","url":"https://beadsheet.com/zh/about/","isPartOf":{"@type":"WebSite","name":"BeadSheet","url":"https://beadsheet.com/"},"inLanguage":"zh-CN"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"BeadSheet","item":"https://beadsheet.com/zh/"},{"@type":"ListItem","position":2,"name":"关于与致谢","item":"https://beadsheet.com/zh/about/"}]}</script>
+<script src="/assets/lang.7863308e8f.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="lang-banner" id="langBanner" hidden lang="en" data-page-lang="zh" data-target-lang="en">
+  <span>This page is also available in English.</span>
+  <a class="lang-banner-go" href="/about/" data-lang-switch="en">Switch to English</a>
+  <button type="button" class="lang-banner-close" aria-label="Dismiss">Dismiss</button>
+</div>
+<header class="site-header">
+  <a class="logo" href="/zh/"><img src="/assets/favicon.svg" alt="" width="28" height="28"> BeadSheet</a>
+  <a class="lang-switch" href="/about/" hreflang="en" lang="en" data-lang-switch="en" title="Read this page in English"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>English</a>
+  <nav aria-label="Main"><a href="/zh/">图纸生成器</a><a href="/zh/#sizes">按板子尺寸</a><a href="/zh/mard-color-chart/">MARD 色号表</a><a href="/zh/bead-size-2-6mm-vs-5mm/">2.6mm 还是 5mm</a><a href="/zh/about/">关于与致谢</a><a href="/zh/privacy/">隐私</a><a href="/zh/contact/">联系</a></nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <h1>关于与致谢</h1>
+    
+  </section>
+  <section class="content prose">
+<h2>这是什么</h2>
+<p>BeadSheet 是一个把图片转成拼豆（熨烫豆、融合豆）图纸的小工具。它先把图片缩放到豆子网格，再用 CIELAB 色彩空间里的 CIEDE2000 色差公式，给每一格挑出最接近的真实色号；需要的话还可以打开 Floyd–Steinberg 抖动，让渐变更自然。</p>
+<h2 id="privacy">隐私</h2>
+<p>图片完全在你的浏览器里处理，不会上传。“我的色号”等设置只保存在当前浏览器的 localStorage 里。不需要注册账号。完整说明见 <a href="/zh/privacy/">隐私说明</a>。</p>
+<h2 id="data">色号数据来源</h2>
+<p>大多数拼豆厂商都没有公开官方的 RGB/HEX 数值，这里用的颜色多是社区根据实物豆子测量或整理出来的近似值；优肯（Artkal）M 系列是例外，用的是优肯官方公布的色卡。不同批次、灯光和屏幕都会有差别，买豆前建议对照实物色卡。</p>
+<ul>
+<li><a href="https://github.com/maxcleme/beadcolors" rel="noopener">maxcleme/beadcolors（MIT 许可）</a>：Perler（raw/perler.csv）、Hama Midi（raw/hama.csv）、Artkal S（raw/artkal_s.csv）的色号、颜色名称和实测 RGB。快照版本：commit f97ff42（2026-08-17）。</li>
+<li><a href="https://github.com/makebead/craft-color-codes" rel="noopener">makebead/craft-color-codes 的 perler-midi.csv</a>：把 Perler 货号（80-19001…）对应到 P01 这类短色号。构建时已核对，RGB 与 beadcolors 完全一致。</li>
+<li><a href="https://github.com/makebead/craft-color-codes/blob/main/data/csv/mard-291.csv" rel="noopener">makebead/craft-color-codes 的 mard-291.csv（CC BY 4.0 许可）</a>：MARD 291 色的色号和色值；MARD 221 色是其中 A–H 和 M 系列。MakeBead 对 pixel-beads.com、Zippland/perler-beads、HansBug/pindou-color-data 三个公开来源做了比对整合。<strong>注意：</strong>MARD 官方没有公开机器可读的色卡，各家公开色值出入不小，这里的颜色只能当作屏幕参考。H1 是透明豆，不参与配色。</li>
+<li><a href="https://cdn.shopify.com/s/files/1/1323/8195/files/M_MINI_Beads_RGB_Color_Chart_2025.pdf?v=1760661747" rel="noopener">优肯（Artkal）官网公布的 M 系列 2.6mm RGB 色卡（M_MINI_Beads_RGB_Color_Chart_2025.pdf）</a>：优肯 Artkal M 221 色的色号和 RGB，逐项照录，没有改动；MH1 在色卡里标为 Transparent（无 RGB），不参与配色。来源页：<a href="https://www.artkalfusebeads.com/collections/m-2-6mm-mini-beads" rel="noopener">M-2.6MM Mini Beads</a>。</li>
+</ul>
+<p>目前收录的色卡：</p><ul><li>Perler（5mm）：103 色</li><li>Hama Midi（5mm）：92 色</li><li>Artkal S（5mm）：199 色</li><li>MARD 221 色（2.6mm）：221 色（其中 H1 为透明豆，不参与配色）</li><li>MARD 291 全色（2.6mm）：291 色（其中 H1 为透明豆，不参与配色）</li><li>优肯 Artkal M 221 色（2.6mm，官方色值）：220 色（官方色卡共 221 色，其中 MH1 为透明色、没有 RGB，未收录）</li></ul>
+<p><strong>漫漫、盼盼、咪小窝：只提供“对应色号”参考列。</strong>选 MARD 色卡出图时，可以在色号用量表、PDF 和 CSV 里加一列这三家的对应色号。数据来自 <a href="https://github.com/HansBug/pindou-color-data" rel="noopener">HansBug/pindou-color-data</a>（MIT 许可，commit 178dafb；上游为 abearxiong/get-colors-from-beans，MIT），是社区整理的“MARD 颜色在各家的编号”，<strong>未经品牌核实</strong>。另一份公开对照表与它不一致、或一个色号有多个候选的，一律留空，不做猜测；也不按颜色相近去推算。这三家不作为独立色卡参与配色，因为没有它们自己的测色数据。</p>
+<p><strong>为什么没有 COCO？</strong>两份公开的 COCO 数据里，同一个色号对应的颜色大多对不上，暂不收录，以免图纸色号误导你买错豆子。</p>
+<h2>开源软件与字体</h2>
+<ul>
+<li><a href="https://github.com/parallax/jsPDF" rel="noopener">jsPDF</a>（MIT 许可）：生成 PDF。</li>
+<li><a href="https://github.com/google/fonts/tree/main/ofl/notosanssc" rel="noopener">Noto Sans SC 思源黑体</a>（SIL Open Font License 1.1）：中文 PDF 使用的字体。为控制体积，只截取了导出文字用到的字形（约 76 KB），仅在导出中文 PDF 时加载。许可证全文见 <a href="/assets/fonts/OFL.txt">/assets/fonts/OFL.txt</a>。</li>
+</ul>
+<h2>示例图片</h2>
+<p>示例中的小花、风景和爱心都是本站用代码画的。本站不提供动漫、游戏等版权角色的图纸。</p>
+<h2>联系</h2>
+<p>有问题或想纠错，请看 <a href="/zh/contact/">联系我们</a>。</p>
+<h2>商标说明</h2>
+<p>Perler®、Hama®、Artkal®（优肯）、MARD 等均为各自所有者的商标。BeadSheet 是独立工具，与任何拼豆厂商都没有关联，也未获其认可。</p>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="footer-cols">
+    <div><strong>BeadSheet</strong><p>免费拼豆图纸生成器。图片只在你的浏览器里处理，不会上传。</p></div>
+    <div><strong>按品牌找生成器</strong><ul class="one-col"><li><a href="/zh/hama-bead-pattern-maker/">Hama 拼豆图纸生成器</a></li><li><a href="/zh/artkal-bead-pattern-maker/">Artkal 拼豆图纸生成器</a></li><li><a href="/zh/fuse-bead-pattern-maker/">通用拼豆图纸生成器</a></li></ul></div>
+    <div><strong>按品牌和板子尺寸找生成器</strong><ul><li><a href="/zh/mard-bead-pattern-maker-52x52/">MARD 52×52（2.6mm）</a></li><li><a href="/zh/mard-bead-pattern-maker-104x104/">MARD 104×104（2.6mm）</a></li><li><a href="/zh/perler-bead-pattern-maker-29x29/">Perler 29×29</a></li><li><a href="/zh/perler-bead-pattern-maker-58x58/">Perler 58×58</a></li><li><a href="/zh/perler-bead-pattern-maker-87x87/">Perler 87×87</a></li><li><a href="/zh/perler-bead-pattern-maker-116x116/">Perler 116×116</a></li><li><a href="/zh/hama-bead-pattern-maker-29x29/">Hama 29×29</a></li><li><a href="/zh/hama-bead-pattern-maker-58x58/">Hama 58×58</a></li><li><a href="/zh/hama-bead-pattern-maker-87x87/">Hama 87×87</a></li><li><a href="/zh/artkal-bead-pattern-maker-29x29/">Artkal 29×29</a></li><li><a href="/zh/artkal-bead-pattern-maker-58x58/">Artkal 58×58</a></li><li><a href="/zh/artkal-bead-pattern-maker-87x87/">Artkal 87×87</a></li></ul></div>
+    <div><strong>更多</strong><ul><li><a href="/zh/artkal-m-bead-pattern-maker/">优肯 M 系列图纸生成器</a></li><li><a href="/zh/bead-size-2-6mm-vs-5mm/">2.6mm 和 5mm 怎么选</a></li><li><a href="/zh/mard-color-chart/">MARD 色号表</a></li><li><a href="/zh/about/">关于与致谢</a></li><li><a href="/zh/privacy/">隐私</a></li><li><a href="/zh/contact/">联系我们</a></li><li><a href="/patterns/">免费拼豆图案（英文）</a></li><li><a href="/perler-bead-color-chart/">Perler 色号表（英文）</a></li><li><a href="/hama-bead-color-chart/">Hama 色号表（英文）</a></li><li><a href="/artkal-bead-color-chart/">Artkal 色号表（英文）</a></li><li><a href="/zh/mard-color-chart/">MARD 色号表</a></li></ul>
+    <p class="small">Perler®、Hama®、Artkal®、MARD 等均为各自所有者的商标。本站为独立工具，与上述品牌无任何关联，也未获其认可。</p></div>
+  </div>
+</footer>
+<div class="cookie-bar" id="cookieBar" role="region" aria-label="Cookie 提示" hidden>
+  <p>本站不设置跟踪 Cookie，也没有广告；只在浏览器里保存少量设置，你的照片不会离开你的设备。 <a href="/zh/privacy/#advertising">隐私与 Cookie 说明</a></p>
+  <button type="button" class="cookie-bar-ok" data-cookie-ok>知道了</button>
+</div>
+
+
+</body>
+</html>

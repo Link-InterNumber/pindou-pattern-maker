@@ -1,0 +1,6 @@
+# 摘自官方 https://nodejs.org/dist/v26.14.0/SHASUMS256.txt （2026-12-21 获取；仅保留 win-x64 相关行）
+3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c  node-v26.14.0-win-x64.zip
+2c8acf149cd489df11cd6ca9c85cc27a3e2ed18a89d839ca4779a0fa7f35bf0d  node-v26.14.0-win-x64.7z
+14c768f33959dd5678c37be4d8c31784f6821dedd3b7fe49831858d6d1345623  win-x64/node.exe
+caad0090dc3add94c06abd01e395e8ec0f1586c10071bda1f99480445d695f6f  win-x64/node.lib
+7509d131e6c89ade507284e144d87ce84bff2ee050d5918cb3f1ed4b15f69923  win-x64/node_pdb.7z
